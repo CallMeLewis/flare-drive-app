@@ -1,43 +1,33 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="220" viewBox="0 0 880 220" role="img" aria-label="Flare Drive — Android companion for BMW EntryNav2">
   <defs>
     <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0%" stop-color="#0E1015"/>
-      <stop offset="100%" stop-color="#1C2030"/>
+      <stop offset="0%" stop-color="#0D141C"/>
+      <stop offset="100%" stop-color="#192430"/>
     </linearGradient>
     <radialGradient id="glow" cx="18%" cy="50%" r="48%">
-      <stop offset="0%" stop-color="#A594FF" stop-opacity="0.22"/>
-      <stop offset="100%" stop-color="#A594FF" stop-opacity="0"/>
+      <stop offset="0%" stop-color="#83C9FF" stop-opacity="0.22"/>
+      <stop offset="100%" stop-color="#83C9FF" stop-opacity="0"/>
     </radialGradient>
+  <linearGradient id="fjord" x2="1" y2="1">
+      <stop stop-color="#1D3852"/>
+      <stop offset="0.7" stop-color="#0B1829"/>
+    </linearGradient>
   </defs>
   <rect x="1" y="1" width="878" height="218" rx="22" fill="url(#bg)" stroke="#272C39" stroke-width="2"/>
   <rect x="1" y="1" width="878" height="218" rx="22" fill="url(#glow)"/>
 
-  <!-- Flare Drive icon -->
-  <g transform="translate(56, 46) scale(0.125)">
-    <rect x="48" y="48" width="928" height="928" rx="208" fill="#0B1120"/>
-    <rect x="48" y="48" width="928" height="928" rx="208" fill="none" stroke="#A78BFA" stroke-opacity="0.45" stroke-width="14"/>
-    <g stroke-linecap="round" stroke-linejoin="round">
-      <path d="M176 822 Q 238 566 460 522 L 482 584 Q 356 612 344 812 Z" fill="#A78BFA" fill-opacity="0.28" stroke="#A78BFA" stroke-opacity="0.55" stroke-width="22"/>
-      <path d="M262 806 Q 300 590 470 552" fill="none" stroke="#A78BFA" stroke-width="22" stroke-dasharray="52 46"/>
-    </g>
-    <g fill="none" stroke="#A78BFA" stroke-linecap="round" stroke-width="60">
-      <line x1="590" y1="265" x2="590" y2="168"/>
-      <line x1="706.7" y1="313.3" x2="775.3" y2="244.7"/>
-      <line x1="755" y1="430" x2="852" y2="430"/>
-      <line x1="706.7" y1="546.7" x2="775.3" y2="615.3"/>
-      <line x1="590" y1="595" x2="590" y2="692"/>
-      <line x1="425" y1="430" x2="328" y2="430"/>
-      <line x1="473.3" y1="313.3" x2="404.7" y2="244.7"/>
-    </g>
-    <circle cx="590" cy="430" r="100" fill="#A78BFA"/>
+  <g transform="translate(56 46) scale(1.28)">
+  <rect width="100" height="100" rx="26" fill="url(#fjord)"/>
+  <path fill-rule="evenodd" fill="#83C9FF" d="M26.73 25.40 A33.5 33.5 0 0 1 73.27 25.40 A2.9 2.9 0 0 1 69.24 29.57 A27.7 27.7 0 0 0 30.76 29.57 A2.9 2.9 0 0 1 26.73 25.40 Z M35.57 32.90 A22 22 0 0 1 64.43 32.90 A2.9 2.9 0 0 1 60.63 37.27 A16.2 16.2 0 0 0 39.37 37.27 A2.9 2.9 0 0 1 35.57 32.90 Z"/>
+  <path fill-rule="evenodd" fill="#F0F8FF" d="M50 43.2 C39.5 43.2 33.5 43.6 30.2 44.8 C28.0 45.6 26.8 46.9 25.6 49.0 L22.2 54.6 L17.6 53.9 C15.8 53.6 15.0 54.8 15.2 56.2 C15.4 57.4 16.4 58.1 18.0 58.1 L19.8 58.1 Q14.5 60 15.5 65 L17 75 Q17.8 80 22 80 H29 Q31 80 32 75 H68 Q69 80 71 80 H78 Q82.2 80 83 75 L84.5 65 Q85.5 60 80.2 58.1 L82.0 58.1 C83.6 58.1 84.6 57.4 84.8 56.2 C85.0 54.8 84.2 53.6 82.4 53.9 L77.8 54.6 L74.4 49.0 C73.2 46.9 72.0 45.6 69.8 44.8 C66.5 43.6 60.5 43.2 50 43.2 Z M50 47.6 C58.6 47.6 64.2 47.9 66.5 48.5 C67.9 48.9 68.7 49.6 69.5 51.0 L73.2 56.6 C73.7 57.4 73.2 58.0 72.1 57.8 C65.2 56.8 57.6 56.3 50 56.3 C42.4 56.3 34.8 56.8 27.9 57.8 C26.8 58.0 26.3 57.4 26.8 56.6 L30.5 51.0 C31.3 49.6 32.1 48.9 33.5 48.5 C35.8 47.9 41.4 47.6 50 47.6 Z M20.5 62 L34.5 64 L39 69 L23.5 68 Z M79.5 62 L65.5 64 L61 69 L76.5 68 Z M41 63 L44.5 70 H55.5 L59 63 Z"/>
   </g>
 
   <!-- Title & subtitle -->
   <text x="214" y="108" fill="#ECEEF3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="44" font-weight="600" letter-spacing="-0.8">Flare Drive</text>
-  <text x="214" y="146" fill="#A3AAB8" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400">Android companion for BMW EntryNav2 head units</text>
+  <text x="214" y="146" fill="#ADC0D1" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="20" font-weight="400">Android companion for BMW EntryNav2 head units</text>
 
   <!-- Subtle right-side pill -->
-  <rect x="706" y="89" width="122" height="40" rx="20" fill="#242038" stroke="#A594FF" stroke-opacity="0.4" stroke-width="1.5"/>
-  <circle cx="728" cy="109" r="4.5" fill="#4ADE80"/>
-  <text x="742" y="114" fill="#ECEEF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500">v2.2.9</text>
+  <rect x="706" y="89" width="122" height="40" rx="20" fill="#203E57" stroke="#83C9FF" stroke-opacity="0.4" stroke-width="1.5"/>
+  <circle cx="728" cy="109" r="4.5" fill="#68DFAB"/>
+  <text x="742" y="114" fill="#ECEEF3" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" font-size="14" font-weight="500">v2.3.0</text>
 </svg>

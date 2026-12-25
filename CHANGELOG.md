@@ -2,6 +2,19 @@
 
 Public release notes for Flare Drive, newest first.
 
+## 2.3.0 — 2026-12-25
+
+- Look for the new white car and blue signal icon. In Settings > Appearance, choose an accent for buttons and highlights while keeping the Fjord backgrounds in light and dark mode.
+- Status now shows an illustration of your car when Flare Drive recognises the model, along with the connection state and when the car was last read.
+- In Plugins, compare the version last detected on the car with the available release, follow download progress and delete a download from your phone. Open Release options to find earlier versions when available.
+- Saved reports now use the name of the operation you ran. The result of a head unit restart appears at the top of the operation screen.
+- System copy is no longer available in Diagnostics. You can still save and share diagnostic reports.
+- Flare Drive now rejects car links with an invalid head unit address and performs stricter checks on plugin downloads.
+
+## 2.2.9 — 2026-11-26
+
+- Diagnostic reports, the live log and log cleanup now read Android Auto's persistent service logs kept across head-unit restarts, while still working with older AA-EntryNav releases.
+
 ## 2.2.8 — 2026-11-24
 
 - **BoostDeck**, **ShiftDeck**, **Bootmod3 Suite**, **MHD+ Suite** and **Engine Fault Codes** in **Plugins** now install on any head unit firmware, at your own risk.
